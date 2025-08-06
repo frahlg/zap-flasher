@@ -1,0 +1,14 @@
+[project]
+name = "zap-flasher"
+version = "0.1.0"
+description = "ESP32-C3 Zap Firmware Flasher - Downloads and flashes the latest srcful-zap-firmware release"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.31.0",
+    "pyserial>=3.5",
+    "esptool>=4.6"
+]
+
+[project.scripts]
+zap-flash = "main:main"
